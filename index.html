@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Quest - Browser Preview</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Number Quest: Browser Preview</h1>
+      <p class="subtitle">Move with WASD/Arrow keys. Press <kbd>V</kbd> to switch POV.</p>
+
+      <section class="hud">
+        <div id="mode">POV: First-person</div>
+        <div id="facing">Facing: North</div>
+        <div id="status">Status: Explore the map</div>
+      </section>
+
+      <section id="firstPerson" class="panel"></section>
+      <section id="secondPerson" class="panel hidden"></section>
+
+      <section class="legend panel">
+        <h2>Legend</h2>
+        <p>. grass | T trees | ~ river | s stone | R ruins | f farm | C campfire | H hut | P player</p>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
